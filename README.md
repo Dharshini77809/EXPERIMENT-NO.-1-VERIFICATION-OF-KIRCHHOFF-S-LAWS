@@ -49,7 +49,7 @@ B. KCL circuit diagram
 
 Figure 2: KCL verification circuit
 
-SIMULATION USING PROTEUS
+## SIMULATION USING PROTEUS
 Build the KVL and KCL circuits in Proteus using the same resistor values and supply voltage as the hardware circuit. Place DC voltmeters and DC ammeters from the Virtual Instruments mode, run the simulation, and paste a screenshot showing the meter readings for each circuit.
 
 A. KVL simulation
@@ -62,7 +62,7 @@ B. KCL simulation
 
 Figure 4: Proteus simulation of KCL circuit
 
-OBSERVATION AND TABULATION
+## OBSERVATION AND TABULATION
 A. KVL – Voltage measurements
 S. No.	Supply voltage Vs (V)	VR1 (V)	VR2 (V)	VR3 (V)	VR1 + VR2 + VR3 (V)
 Theoritical					
@@ -71,7 +71,7 @@ B. KCL – Current measurements
 S. No.	Supply voltage Vs (V)	Total current It (A)	Branch current I1 (A)	Branch current I2 (A)	Branch current I3 (A)	I1 + I2 + I3 (A)
 Theoritical						
 Practical						
-CALCULATIONS
+## CALCULATIONS
 A. KVL
 According to KVL, Vs = VR1 + VR2 + VR3.
 
@@ -90,5 +90,5 @@ Substitute the observed values and verify that the total current entering the no
 
 Figure 6: KCL calculation
 
-RESULT
+## RESULT
 Thus, Kirchhoff's Voltage Law (KVL) and Kirchhoff's Current Law (KCL) were verified experimentally and through Proteus simulation for the given circuits.
